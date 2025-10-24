@@ -1,0 +1,11 @@
+.vscode/
+.idea/
+build/
+CMakeFiles/
+
+*.obj
+*.o
+
+hello_gtkmm
+
+a.out
